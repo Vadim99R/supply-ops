@@ -1,0 +1,13 @@
+:root{--br:1.25rem}
+.card{display:block;background:white;border:1px solid #e5e7eb;border-radius:var(--br);padding:1rem}
+.card:hover{box-shadow:0 8px 24px rgba(0,0,0,.06);transform:translateY(-1px);transition:.2s}
+.card-title{font-weight:700;font-size:1.125rem}
+.card-sub{color:#475569;font-size:.95rem}
+.badge{font-size:.75rem;background:#eef2ff;border:1px solid #c7d2fe;border-radius:9999px;padding:.15rem .5rem}
+.table{width:100%;border-collapse:separate;border-spacing:0}
+.table th,.table td{border-bottom:1px solid #e5e7eb;padding:.6rem .75rem;font-size:.95rem}
+.table th{text-align:left;color:#475569;font-weight:600;background:#f8fafc}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem}
+.kpi .box{background:white;border:1px solid #e5e7eb;border-radius:var(--br);padding:1rem}
+.kpi .value{font-weight:700;font-size:1.5rem}
+.kpi .label{color:#64748b}

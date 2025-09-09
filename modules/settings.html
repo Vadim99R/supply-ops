@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supply Ops — Настройки</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/app.css" />
+</head>
+<body class="min-h-screen bg-slate-50">
+  <div class="max-w-3xl mx-auto p-6 space-y-6">
+    <a href="../main-menu.html" class="text-sm text-indigo-600">&larr; Назад</a>
+    <h1 class="text-2xl font-bold">Настройки</h1>
+    <p class="text-slate-600">Укажите ID таблиц и API ключ (необязательно).</p>
+
+    <div class="bg-white border rounded-2xl p-4 space-y-4">
+      <label class="block">
+        <span class="text-sm text-slate-700">Google Sheets API Key (опционально)</span>
+        <input id="apiKey" class="mt-1 w-full border rounded-lg p-2" placeholder="Введите API ключ (начинается с AIza...)" />
+      </label>
+      <label class="block">
+        <span class="text-sm text-slate-700">ID таблицы (аналитика/1ИП)</span>
+        <input id="analyticsId" class="mt-1 w-full border rounded-lg p-2" placeholder="Например: 1CYRkU..." />
+      </label>
+      <label class="block">
+        <span class="text-sm text-slate-700">ID таблицы (поставка/Поставка 1ИП)</span>
+        <input id="packagesId" class="mt-1 w-full border rounded-lg p-2" placeholder="Например: 1Nejka..." />
+      </label>
+      <div class="flex gap-2">
+        <button id="saveBtn" class="px-4 py-2 rounded-lg border bg-indigo-600 text-white">Сохранить</button>
+        <button id="clearBtn" class="px-4 py-2 rounded-lg border">Сбросить</button>
+      </div>
+      <div id="status" class="text-sm text-slate-600"></div>
+    </div>
+  </div>
+  <script src="../js/core/settings.js"></script>
+</body>
+</html>

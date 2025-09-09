@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supply Ops — Закупки</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/app.css" />
+</head>
+<body class="min-h-screen bg-slate-50">
+  <div class="max-w-6xl mx-auto p-6 space-y-6">
+    <a href="../main-menu.html" class="text-sm text-indigo-600">&larr; Назад</a>
+    <h1 class="text-2xl font-bold">Модуль закупок</h1>
+    <div class="bg-white border rounded-2xl p-4 space-y-4">
+      <div class="flex gap-2 items-end">
+        <button id="demoBtn" class="px-4 py-2 rounded-lg border">DEMO</button>
+        <div id="status" class="text-sm text-slate-600"></div>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="table" id="prTable">
+          <thead>
+            <tr><th>Артикул</th><th>Поставщик</th><th>Потребность</th><th>Статус</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <script src="../js/modules/procurement.js"></script>
+</body>
+</html>

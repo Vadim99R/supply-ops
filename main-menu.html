@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supply Ops — Главное меню</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body class="min-h-screen bg-slate-50">
+  <div class="max-w-6xl mx-auto p-6">
+    <header class="mb-6 flex items-center justify-between">
+      <div>
+        <h1 class="text-3xl font-bold">Главное меню</h1>
+        <p class="text-slate-600">Быстрый доступ ко всем модулям</p>
+      </div>
+      <div class="text-sm text-slate-500">v0.1 (fork)</div>
+    </header>
+
+    <section class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <a href="modules/packaging.html" class="card">
+        <h3 class="card-title">План упаковки</h3>
+        <p class="card-sub">2 недели / 4.5 недели, прогресс выполнения</p>
+      </a>
+      <a href="modules/supply-plan.html" class="card">
+        <h3 class="card-title">План поставок</h3>
+        <p class="card-sub">Формирование поставок и распределение по складам</p>
+      </a>
+      <a href="modules/procurement.html" class="card">
+        <h3 class="card-title">Модуль закупок</h3>
+        <p class="card-sub">Потребность, заказы, статусы, бюджет</p>
+      </a>
+      <a href="modules/analytics.html" class="card opacity-60 pointer-events-none">
+        <h3 class="card-title">Аналитика (скоро)</h3>
+        <p class="card-sub">Дашборды, KPI и отчеты</p>
+      </a>
+      <a href="modules/settings.html" class="card">
+        <h3 class="card-title">Настройки</h3>
+        <p class="card-sub">API ключ, публичные ссылки, ID таблиц</p>
+      </a>
+      <a href="docs/README.html" class="card">
+        <h3 class="card-title">Документация</h3>
+        <p class="card-sub">Как подключить данные и расширять модули</p>
+      </a>
+    </section>
+  </div>
+
+  <script>
+    // simple card styles using Tailwind classes
+  </script>
+</body>
+</html>

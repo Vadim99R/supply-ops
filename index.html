@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supply Ops — Главная</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body class="min-h-screen bg-slate-50">
+  <div class="max-w-5xl mx-auto p-6">
+    <header class="mb-6">
+      <h1 class="text-3xl font-bold">Supply Ops</h1>
+      <p class="text-slate-600">Единая панель для учета остатков, задач на упаковку и формирования поставок.</p>
+    </header>
+
+    <nav class="grid gap-4 sm:grid-cols-2">
+      <a href="main-menu.html" class="block rounded-2xl border p-6 hover:shadow transition bg-white">
+        <h2 class="text-xl font-semibold">Главное меню</h2>
+        <p class="text-slate-600">Навигация по модулям системы</p>
+      </a>
+      <a href="modules/packaging.html" class="block rounded-2xl border p-6 hover:shadow transition bg-white">
+        <h2 class="text-xl font-semibold">План упаковки</h2>
+        <p class="text-slate-600">Приоритеты и выполнение задач</p>
+      </a>
+      <a href="modules/supply-plan.html" class="block rounded-2xl border p-6 hover:shadow transition bg-white">
+        <h2 class="text-xl font-semibold">План поставок</h2>
+        <p class="text-slate-600">Формирование поставок и распределение по складам</p>
+      </a>
+      <a href="modules/procurement.html" class="block rounded-2xl border p-6 hover:shadow transition bg-white">
+        <h2 class="text-xl font-semibold">Закупки</h2>
+        <p class="text-slate-600">Управление закупками и поставщиками</p>
+      </a>
+    </nav>
+  </div>
+</body>
+</html>
